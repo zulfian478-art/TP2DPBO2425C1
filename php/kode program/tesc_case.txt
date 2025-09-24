@@ -1,0 +1,35 @@
+=== TESTCASE UNTUK PHP TOKO HP ===
+
+# Data awal sudah ada 5 HP:
+1. iPhone
+2. Galaxy S22
+3. Redmi Note
+4. Pixel 7
+5. ROG Phone
+
+# Langkah uji:
+1. Tambahkan HP baru:
+   ID       : 6
+   Nama     : Vivo V15
+   Harga    : 450
+   Merk     : Vivo
+   Garansi  : 1 Tahun
+   Daya     : 18W
+   Prosesor : Snapdragon 710
+   RAM      : 6GB
+   Storage  : 128GB
+   Foto     : vivo_v15.jpg
+
+2. Tampilkan semua HP → pastikan data Vivo V15 muncul.
+
+3. Edit data HP dengan ID 2:
+   - Nama ubah jadi "Galaxy S22 Ultra"
+   - Harga ubah jadi 1400
+   - RAM ubah jadi 12GB
+
+4. Hapus data HP dengan ID 3 (Redmi Note).
+
+5. Gunakan tombol "Reset" → pastikan kembali ke 5 data awal.
+6. Gunakan tombol "Reset Semua" → pastikan semua data terhapus.
+
+=== END OF TEST ===
